@@ -1,4 +1,4 @@
-# 📚 Library Management System
+#  Library Management System
 
 A full-stack web application developed to manage library books easily.
 
